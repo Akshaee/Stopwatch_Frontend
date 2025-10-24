@@ -1,0 +1,75 @@
+body{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url('img_bg.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+}
+
+#headOne{
+  font-size: 5rem;
+  font-family: "Arial", sans-serif;
+  color: hsl(181, 77%, 73%);
+}
+
+#container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  border: 3px solid;
+  backdrop-filter: blur(3.5px);
+  border-color: hsla(200, 20%, 60%, 0.268);
+  border-radius: 50px;
+  background-color: hsla(0, 0%, 100%, 0.293);
+}
+
+#display{
+  font-size: 5rem;
+  font-family: monospace;
+  font-weight: bold;
+  color: hsla(247, 83%, 20%, 0.475);
+  text-shadow: 2px 2px 2px hsla(97, 61%, 10%, 0.726);
+  margin-bottom: 25px;
+}
+
+#controls button{
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin: 5px0;
+  min-width: 125px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.3s ease-out;
+}
+
+#startBtn{
+  background-color: rgba(0, 255, 17, 40%);
+}
+
+#startBtn:hover{
+  background-color: rgba(0, 255, 17, 100%);
+}
+
+#stopBtn{
+  background-color: rgba(254, 0, 0, 40%)
+}
+
+#stopBtn:hover{
+  background-color: rgba(254, 0, 0, 100%);
+}
+
+#resetBtn{
+  background-color: rgba(0, 25, 250, 40%)
+}
+
+#resetBtn:hover{
+  background-color: rgba(0, 25, 250, 100%);
+}
